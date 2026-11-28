@@ -228,7 +228,7 @@ export const categories = [
     products: [
       // CONFIRMAR: la hoja no dice "Gaseosa", lo deduje por los tamaños
       { name: 'Gaseosa personal (mini)', ingredients: null, price: 2500 },
-      { name: 'Gaseosa 400 ml', ingredients: null, price: 4000 }, // la hoja tenía un 3.500 tachado
+      { name: 'Gaseosa personal', ingredients: null, price: 4000 }, // la hoja tenía un 3.500 tachado
       { name: 'Gaseosa 1 litro', ingredients: null, price: 6000 },
       { name: 'Gaseosa 2 litros', ingredients: null, price: 8000 },
       { name: 'Gaseosa 1,5 litros', ingredients: null, price: 10000 },
@@ -238,8 +238,7 @@ export const categories = [
       { name: 'Jugo del Valle', ingredients: null, price: 7000 }, // CONFIRMAR: ¿es de litro?
       { name: 'Jugo del Valle personal', ingredients: null, price: 3000 },
       { name: 'Agua Manzana 1 litro', ingredients: null, price: 7000 },
-      // PENDIENTE: si también aplica versión personal, descomenta y ajusta el precio:
-      // { name: 'Agua Manzana personal', ingredients: null, price: 3000 },
+      { name: 'Agua Manzana personal', ingredients: null, price: 3000 },
       { name: 'Té', ingredients: null, price: 6000 }, // CONFIRMAR: ¿qué té y qué tamaño?
     ],
   },
