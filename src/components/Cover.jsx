@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import logoImg from '../assets/logo/LOGO.png'
 
 // Una hoja dibujada solo con líneas (contorno + nervaduras)
 function Leaf({ x, y, angle, scale }) {
@@ -87,7 +88,7 @@ function Cover() {
 
         {/* ---- Contenido ---- */}
         <div className="relative z-10 flex flex-col items-center">
-          {/* Logo: usa public/images/logo.png. Si no existe, muestra una "B" */}
+          {/* Logo: usa src/assets/logo/LOGO.png. Si falla, muestra una "B" */}
           {logoFailed ? (
             <div
               aria-hidden="true"
@@ -97,10 +98,10 @@ function Cover() {
             </div>
           ) : (
             <img
-              src="/images/logo.png"
-              alt="Logo de Fast Food El Boxter"
+              src={logoImg}
+              alt="Logo de Comidas Rápidas El Boxter"
               onError={() => setLogoFailed(true)}
-              className="cover-logo h-28 w-28 rounded-full border-2 border-gold bg-paper object-contain p-1"
+              className="cover-logo h-32 w-32 rounded-full border-2 border-gold bg-white object-cover p-0.5"
             />
           )}
 
@@ -123,8 +124,8 @@ function Cover() {
 
           <h1 className="font-display leading-none">
             <span className="sr-only">Menú de </span>
-            <span className="block text-lg tracking-[0.5em] text-muted sm:text-2xl">
-              FAST FOOD
+            <span className="block text-base tracking-[0.35em] text-muted sm:text-xl sm:tracking-[0.45em]">
+              COMIDAS RÁPIDAS
             </span>
             <span className="mt-1 block text-5xl tracking-wide text-paper sm:text-7xl">
               EL <span className="text-gold">BOXTER</span>

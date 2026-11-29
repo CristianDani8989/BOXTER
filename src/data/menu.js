@@ -1,4 +1,4 @@
-// Datos del menú de FAST FOOD EL BOXTER
+// Datos del menú de COMIDAS RÁPIDAS EL BOXTER
 // Precios actualizados el 28/11/2026 con las hojas escritas a mano.
 //
 // price: número sin puntos (7000 = $7.000). La pantalla agrega el "$" y los puntos.
@@ -60,9 +60,21 @@ export const categories = [
     name: 'HAMBURGUESAS',
     image: hamburguesaImg,
     products: [
-      { name: 'Sencilla de Carne', ingredients: 'Hamburguesa con una porción de carne', price: 17000 }, // SUGERIDA
-      { name: 'Doble Carne', ingredients: 'Hamburguesa con doble porción de carne', price: 23000 }, // SUGERIDA
-      { name: 'De Pollo', ingredients: 'Hamburguesa con pollo', price: 18000 }, // SUGERIDA
+      {
+        name: 'Hamburguesa de Carne',
+        ingredients: 'Hamburguesa con una porción de carne',
+        price: 17000,
+      },
+      {
+        name: 'Doble Carne',
+        ingredients: 'Hamburguesa con doble porción de carne',
+        price: 23000,
+      },
+      {
+        name: 'Hamburguesa de Pollo',
+        ingredients: 'Hamburguesa con pollo',
+        price: 18000,
+      },
       { name: 'Mixta', ingredients: 'Hamburguesa con carne y pollo', price: 24000 }, // SUGERIDA
       { name: 'Ranchera', ingredients: 'Hamburguesa con ranchera', price: 20000 }, // SUGERIDA
       { name: 'Ranchera con Carne', ingredients: 'Hamburguesa con ranchera y carne', price: 28000 }, // SUGERIDA
@@ -157,8 +169,8 @@ export const categories = [
       { name: 'Lomo de Cerdo', ingredients: null, price: 25000 },
       { name: 'Pechuga Gratinada', ingredients: null, price: 30000 },
       { name: 'Costilla BBQ', ingredients: null, price: 30000 },
-      { name: 'Carne-Pollo-Cerdo', ingredients: 'Papa a la francesa o bollo limpio', price: 35000 },
-      { name: 'Mixto', ingredients: 'Carne y pollo', price: 35000 },
+      { name: 'Carne-Pollo-Cerdo', ingredients: 'Papa a la francesa o bollo limpio', price: 38000 },
+      { name: 'Mixto', ingredients: 'Carne y pollo', price: 32000 },
     ],
   },
   {
@@ -214,6 +226,7 @@ export const categories = [
       { name: 'Banano', milk: 6000, water: 5000 },
       { name: 'Mora', milk: 6000, water: 5000 },
       { name: 'Fresa', milk: 6000, water: 5000 },
+      { name: 'Jugo de naranja', milk: 6000, water: 6000 },
       { name: 'Milo', milk: 6000, water: null },
     ],
 
